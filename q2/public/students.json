@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "firstname": "Rahul",
+    "lastname": "Sharma",
+    "semester": 5,
+    "div": "A",
+    "gender": "Male",
+    "course": "BCA"
+  },
+  {
+    "id": 2,
+    "firstname": "Priya",
+    "lastname": "Patel",
+    "semester": 4,
+    "div": "B",
+    "gender": "Female",
+    "course": "BCA"
+  },
+  {
+    "id": 3,
+    "firstname": "Amit",
+    "lastname": "Shah",
+    "semester": 5,
+    "div": "A",
+    "gender": "Male",
+    "course": "BSc IT"
+  },
+  {
+    "id": 4,
+    "firstname": "Neha",
+    "lastname": "Mehta",
+    "semester": 3,
+    "div": "C",
+    "gender": "Female",
+    "course": "BCA"
+  },
+  {
+    "id": 5,
+    "firstname": "Karan",
+    "lastname": "Desai",
+    "semester": 6,
+    "div": "B",
+    "gender": "Male",
+    "course": "BSc IT"
+  },
+  {
+    "id": 6,
+    "firstname": "Pooja",
+    "lastname": "Joshi",
+    "semester": 4,
+    "div": "A",
+    "gender": "Female",
+    "course": "BCA"
+  },
+  {
+    "id": 7,
+    "firstname": "Vivek",
+    "lastname": "Patel",
+    "semester": 6,
+    "div": "C",
+    "gender": "Male",
+    "course": "BCA"
+  },
+  {
+    "id": 8,
+    "firstname": "Anjali",
+    "lastname": "Shah",
+    "semester": 3,
+    "div": "B",
+    "gender": "Female",
+    "course": "BSc IT"
+  }
+]
